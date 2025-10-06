@@ -1,0 +1,2 @@
+# Nbs_data_Multicolinearity
+Checking multicolinearity among variables
